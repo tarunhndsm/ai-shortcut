@@ -4746,5 +4746,59 @@
   "breaking": false,
   "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261219-0309.mp4",
   "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261219-0309-sheet.jpg"
+ },
+ {
+  "id": "as-20261219-0339",
+  "made_at": "2026-12-18T22:29:56Z",
+  "status": "scheduled",
+  "story": "ACE Music released V1 Flash, an open model that generates and streams full songs locally faster than playback speed.",
+  "title": "ACE Music V1 Flash: Generate AI Songs Locally",
+  "description": "ACE Music V1 Flash is an open model that generates and streams full songs locally on your own machine. It runs on consumer hardware starting at 8 GB of memory without cloud subscriptions.",
+  "tags": [
+   "ACE Music",
+   "ACE Music V1 Flash",
+   "AI Music",
+   "Local AI",
+   "Open Source AI",
+   "Music Generation",
+   "Text to Audio",
+   "Audio AI"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#AIMusic",
+   "#LocalAI"
+  ],
+  "chip": "OPEN SOURCE",
+  "source": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+  "keys": [
+   "gh:ace-music/ace-music-v1-flash",
+   "hf:ace-music/ace-music-v1-flash"
+  ],
+  "entity": "gh:ace-music/ace-music-v1-flash",
+  "duration": 24.68,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 10,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean, highly professional design with accurate visuals and readable typography matching the script."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261219-0339.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261219-0339-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-19 06:00",
+  "due_at": "2026-12-19T00:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "RZ1LOeBgC4o",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/RZ1LOeBgC4o",
+    "via": "youtube"
+   }
+  }
  }
 ]
