@@ -4699,5 +4699,52 @@
    }
   },
   "posted_at": "2026-11-11T06:36:48Z"
+ },
+ {
+  "id": "as-20261219-0309",
+  "made_at": "2026-12-18T21:56:37Z",
+  "status": "rejected",
+  "story": "Open-source alternatives to OpenAI Skydive (Freefall, DeskDive, OpenSky) let you control your Mac or PC by voice and screen capture.",
+  "title": "Freefall: Control Your Desktop Hands-Free with AI",
+  "description": "Freefall is an open-source voice and screen agent alternative to OpenAI Skydive. Connect any API or run local models to automate your computer without subscriptions.",
+  "tags": [
+   "Freefall",
+   "OpenAI Skydive",
+   "AI desktop agent",
+   "computer use agent",
+   "open source AI",
+   "voice control",
+   "Ollama",
+   "automation"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#Freefall",
+   "#OpenSourceAI"
+  ],
+  "chip": "TRENDING REPO",
+  "source": "https://github.com/walidboulanouar/freefall",
+  "keys": [
+   "gh:walidboulanouar/freefall",
+   "gh:lymvista/deskdive",
+   "gh:saadkamal/opensky"
+  ],
+  "entity": "gh:walidboulanouar/freefall",
+  "duration": 23.82,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 6,
+   "publish": false,
+   "defects": [
+    "Captions completely disappear in the final frame, leaving the end of the voiceover ('locking you into monthly subscriptions') uncaptioned",
+    "Frame 8 caption ('manually') is dim and has extremely poor contrast compared to the rest of the video"
+   ],
+   "notes": "The visual styling and layout are sleek, but the disappearing captions at the end and poor caption contrast in frame 8 need fixing before publishing."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261219-0309.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261219-0309-sheet.jpg"
  }
 ]
