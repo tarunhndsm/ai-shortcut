@@ -4649,7 +4649,7 @@
  {
   "id": "as-20261109-1715",
   "made_at": "2026-11-09T11:52:35Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "VoiceStudio brings fully local ElevenLabs-style voice cloning, video dubbing, and audiobook creation across 646 languages to your PC for free.",
   "title": "VoiceStudio: Free Local Voice Cloning and Video Dubbing",
   "description": "VoiceStudio brings local voice cloning, video dubbing, and audiobook creation in 646 languages directly to your desktop. It runs completely offline with no paid API subscriptions.",
@@ -4693,10 +4693,11 @@
   "posted": {
    "youtube": {
     "id": "qEEOIH7VCqs",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/qEEOIH7VCqs",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-11-11T06:36:48Z"
  }
 ]
