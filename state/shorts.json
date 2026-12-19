@@ -4750,7 +4750,7 @@
  {
   "id": "as-20261219-0339",
   "made_at": "2026-12-18T22:29:56Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "ACE Music released V1 Flash, an open model that generates and streams full songs locally faster than playback speed.",
   "title": "ACE Music V1 Flash: Generate AI Songs Locally",
   "description": "ACE Music V1 Flash is an open model that generates and streams full songs locally on your own machine. It runs on consumer hardware starting at 8 GB of memory without cloud subscriptions.",
@@ -4795,10 +4795,11 @@
   "posted": {
    "youtube": {
     "id": "RZ1LOeBgC4o",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/RZ1LOeBgC4o",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-19T00:30:21Z"
  }
 ]
