@@ -4801,5 +4801,58 @@
    }
   },
   "posted_at": "2026-12-19T00:30:21Z"
+ },
+ {
+  "id": "as-20261219-1013",
+  "made_at": "2026-12-19T04:56:03Z",
+  "status": "scheduled",
+  "story": "Blender-Anything converts smartphone videos into dimensionally accurate 3D scenes inside Blender",
+  "title": "Turn Phone Video into 3D with Blender-Anything",
+  "description": "Blender-Anything is an agent skill that converts phone video into scaled 3D geometry inside Blender. It calibrates camera tracking and room dimensions using simple reference measurements or floor plans. You get an editable scene with matched lighting ready for rendering.",
+  "tags": [
+   "Blender",
+   "Blender-Anything",
+   "Claude Code",
+   "3D Modeling",
+   "Python",
+   "VFX",
+   "Computer Vision",
+   "Open Source"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#Blender3D",
+   "#AI"
+  ],
+  "chip": "OPEN SOURCE",
+  "source": "https://github.com/TiElixir/blender-anything",
+  "keys": [
+   "gh:tielixir/blender-anything"
+  ],
+  "entity": "gh:tielixir/blender-anything",
+  "duration": 26.845,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Professional layout, clear text, and well-structured presentation of the AI tool."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261219-1013.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261219-1013-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-19 13:00",
+  "due_at": "2026-12-19T07:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "4SAXk6cMzAk",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/4SAXk6cMzAk",
+    "via": "youtube"
+   }
+  }
  }
 ]
