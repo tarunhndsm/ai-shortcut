@@ -4908,5 +4908,58 @@
    }
   },
   "posted_at": "2026-12-19T14:30:24Z"
+ },
+ {
+  "id": "as-20261220-0312",
+  "made_at": "2026-12-19T21:52:44Z",
+  "status": "scheduled",
+  "story": "bob: A 3D modeling and path-tracing engine built for AI agents that is up to 497x faster than Blender",
+  "title": "Why Bob Builds 3D Scenes 200x Faster Than Blender",
+  "description": "Bob is a lightweight 3D engine and path tracer designed specifically for AI agents. It gives agents instant geometry feedback to self-correct models in milliseconds.",
+  "tags": [
+   "Bob 3D",
+   "AI agents",
+   "Blender",
+   "MCP server",
+   "3D modeling",
+   "CAD",
+   "path tracing",
+   "open source"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#AIAgents",
+   "#3DModeling"
+  ],
+  "chip": "TRENDING REPO",
+  "source": "https://github.com/Bndrwe/bob",
+  "keys": [
+   "gh:bndrwe/bob"
+  ],
+  "entity": "gh:bndrwe/bob",
+  "duration": 27.74,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.8-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean design, accurate visuals matching the script, and professional layout."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261220-0312.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261220-0312-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-20 06:00",
+  "due_at": "2026-12-20T00:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "pvw93Y_7cRU",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/pvw93Y_7cRU",
+    "via": "youtube"
+   }
+  }
  }
 ]
