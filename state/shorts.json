@@ -4859,7 +4859,7 @@
  {
   "id": "as-20261219-1730",
   "made_at": "2026-12-19T12:14:06Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Anarlog is an open-source, local-first AI meeting notepad that runs completely on your device without bots joining your calls.",
   "title": "Anarlog Gives You Bot-Free Local AI Meeting Notes",
   "description": "Anarlog is an open-source, local-first AI notepad that transcribes calls directly on your device without sending a bot. Keep your meeting notes in a local database without cloud lock-in.",
@@ -4902,10 +4902,11 @@
   "posted": {
    "youtube": {
     "id": "U57wPsky2cs",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/U57wPsky2cs",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-19T14:30:24Z"
  }
 ]
