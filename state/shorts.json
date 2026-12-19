@@ -4805,7 +4805,7 @@
  {
   "id": "as-20261219-1013",
   "made_at": "2026-12-19T04:56:03Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Blender-Anything converts smartphone videos into dimensionally accurate 3D scenes inside Blender",
   "title": "Turn Phone Video into 3D with Blender-Anything",
   "description": "Blender-Anything is an agent skill that converts phone video into scaled 3D geometry inside Blender. It calibrates camera tracking and room dimensions using simple reference measurements or floor plans. You get an editable scene with matched lighting ready for rendering.",
@@ -4849,10 +4849,11 @@
   "posted": {
    "youtube": {
     "id": "4SAXk6cMzAk",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/4SAXk6cMzAk",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-19T07:30:20Z"
  }
 ]
