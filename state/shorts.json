@@ -4855,5 +4855,57 @@
    }
   },
   "posted_at": "2026-12-19T07:30:20Z"
+ },
+ {
+  "id": "as-20261219-1730",
+  "made_at": "2026-12-19T12:14:06Z",
+  "status": "scheduled",
+  "story": "Anarlog is an open-source, local-first AI meeting notepad that runs completely on your device without bots joining your calls.",
+  "title": "Anarlog Gives You Bot-Free Local AI Meeting Notes",
+  "description": "Anarlog is an open-source, local-first AI notepad that transcribes calls directly on your device without sending a bot. Keep your meeting notes in a local database without cloud lock-in.",
+  "tags": [
+   "anarlog",
+   "ai meeting notes",
+   "local ai",
+   "whisper",
+   "ollama",
+   "granola alternative",
+   "open source ai"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#AI",
+   "#OpenSource"
+  ],
+  "chip": "TRENDING REPO",
+  "source": "https://github.com/fastrepl/anarlog",
+  "keys": [
+   "gh:fastrepl/anarlog"
+  ],
+  "entity": "gh:fastrepl/anarlog",
+  "duration": 23.519,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Professional layout and clear text with no major visual bugs."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261219-1730.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261219-1730-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-19 20:00",
+  "due_at": "2026-12-19T14:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "U57wPsky2cs",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/U57wPsky2cs",
+    "via": "youtube"
+   }
+  }
  }
 ]
