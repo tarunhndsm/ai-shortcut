@@ -5063,7 +5063,7 @@
  {
   "id": "as-20261220-1737",
   "made_at": "2026-12-20T12:12:15Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "OpenTick releases a 130 KB open-source TradingView alternative with zero dependencies",
   "title": "OpenTick: A 130 KB TradingView Alternative",
   "description": "OpenTick is a lightweight, open-source alternative to TradingView written in Anthropic's Rattle. It delivers full charting and paper trading in an 8 MB memory footprint with zero dependencies. No subscriptions, ads, or API keys required.",
@@ -5107,10 +5107,11 @@
   "posted": {
    "youtube": {
     "id": "AGCj37nPAQs",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/AGCj37nPAQs",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-20T14:30:21Z"
  }
 ]
