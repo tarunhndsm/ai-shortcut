@@ -4962,5 +4962,58 @@
    }
   },
   "posted_at": "2026-12-20T00:30:03Z"
+ },
+ {
+  "id": "as-20261220-1028",
+  "made_at": "2026-12-20T05:07:34Z",
+  "status": "scheduled",
+  "story": "Cinetic lets AI coding agents generate cinematic motion design videos and launch films from plain prompt instructions",
+  "title": "Cinetic: AI Coding Agents Can Now Direct Launch Films",
+  "description": "Cinetic is an open source skill that turns AI coding agents into motion designers. Give it a prompt to script, animate, and cut launch videos with editable source code.",
+  "tags": [
+   "Cinetic",
+   "AI coding",
+   "motion design",
+   "Claude Code",
+   "AI video",
+   "Remotion",
+   "developer tools",
+   "open source AI"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#AI",
+   "#Coding"
+  ],
+  "chip": "TRENDING REPO",
+  "source": "https://github.com/Leonxlnx/cinetic",
+  "keys": [
+   "gh:leonxlnx/cinetic"
+  ],
+  "entity": "gh:leonxlnx/cinetic",
+  "duration": 26.295,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 10,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean, highly professional tech short with perfectly synchronized visuals and readable captions throughout."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261220-1028.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261220-1028-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-20 13:00",
+  "due_at": "2026-12-20T07:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "2tMZnP3fXLw",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/2tMZnP3fXLw",
+    "via": "youtube"
+   }
+  }
  }
 ]
