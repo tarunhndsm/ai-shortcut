@@ -5113,5 +5113,58 @@
    }
   },
   "posted_at": "2026-12-20T14:30:21Z"
+ },
+ {
+  "id": "as-20261221-0326",
+  "made_at": "2026-12-20T22:02:51Z",
+  "status": "scheduled",
+  "story": "VoiceStudio trends as an open-source, fully local ElevenLabs alternative for AI voice cloning and dubbing",
+  "title": "VoiceStudio: The Local ElevenLabs Alternative",
+  "description": "VoiceStudio runs voice cloning, voice design, and video dubbing entirely on your local machine across 646 languages. Here is how it works and the license catch you need to know.",
+  "tags": [
+   "VoiceStudio",
+   "voice cloning",
+   "ElevenLabs alternative",
+   "local AI",
+   "text to speech",
+   "open source AI",
+   "video dubbing",
+   "AI voice"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#VoiceStudio",
+   "#AItools"
+  ],
+  "chip": "FREE TOOL",
+  "source": "https://github.com/debpalash/VoiceStudio",
+  "keys": [
+   "gh:debpalash/voicestudio"
+  ],
+  "entity": "gh:debpalash/voicestudio",
+  "duration": 32.265,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 10,
+   "publish": true,
+   "defects": [],
+   "notes": "Highly professional video with crisp typography, well-aligned UI visuals, and clean text animations."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261221-0326.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261221-0326-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-21 06:00",
+  "due_at": "2026-12-21T00:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "OBC5i8AYYgs",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/OBC5i8AYYgs",
+    "via": "youtube"
+   }
+  }
  }
 ]
