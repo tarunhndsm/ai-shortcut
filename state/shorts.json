@@ -5016,5 +5016,48 @@
    }
   },
   "posted_at": "2026-12-20T07:30:38Z"
+ },
+ {
+  "id": "as-20261220-1720",
+  "made_at": "2026-12-20T12:06:26Z",
+  "status": "rejected",
+  "story": "Caramel-2 is a new local voice AI model designed to run directly on a MacBook",
+  "title": "Caramel-2: Run Realistic Voice AI Locally on Mac",
+  "description": "Caramel-2 is a 1.1B parameter open-source text-to-speech model designed to run offline on Apple Silicon Macs. It generates natural human audio with laughs, hesitations, and emotions without cloud API costs.",
+  "tags": [
+   "Caramel-2",
+   "text to speech",
+   "local AI",
+   "MacBook AI",
+   "open source TTS",
+   "Apple Silicon AI",
+   "AI voice generator"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#TextToSpeech",
+   "#OpenSourceAI"
+  ],
+  "chip": "OPEN SOURCE",
+  "source": "https://github.com/naklecha/caramel-2",
+  "keys": [
+   "gh:naklecha/caramel-2"
+  ],
+  "entity": "gh:naklecha/caramel-2",
+  "duration": 25.588,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.8-flash",
+  "problems": [],
+  "judge": {
+   "score": 6,
+   "publish": false,
+   "defects": [
+    "Visual glitch in frame 6 graphic text showing raw escape characters ('\\to stream first audio/')"
+   ],
+   "notes": "Frame 6 features a text rendering bug with backslashes/slashes inside the circular graphic."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261220-1720.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261220-1720-sheet.jpg"
  }
 ]
