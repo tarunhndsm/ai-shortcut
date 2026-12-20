@@ -49,7 +49,6 @@
  "scanned:github-trending-typescript": "2026-11-08T11:28:48Z",
  "scanned:github-trending-go": "2026-11-08T11:28:48Z",
  "scanned:github-trending-python": "2026-11-08T11:28:48Z",
- "https://news.ycombinator.com/item": "2026-11-09T11:44:25Z",
  "https://huggingface.co/papers/2612.28528": "2026-12-18T16:06:26Z",
  "https://huggingface.co/papers/2612.28106": "2026-12-18T16:06:26Z",
  "https://huggingface.co/papers/2612.29445": "2026-12-18T16:06:26Z",
@@ -1077,5 +1076,14 @@
  "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaW56NUh3ZGJrdkxzMS14NkpBMmYzNGtzdzlWVWtmRk5QTHAzMFZFUkxSUHlDWklUUWtNTi1tWG9ONElVQk9hRHQ5amhuNkN2OEw2VXRIMEY1RDJyQkF4ZU9XaE83ZEdkQnhoeHhlU3ZQTUxSeEpKY0d0dDFnUTRDLWE3bTNMY3lVTWdTcXhzVVNFRUxTd1F1a19OU09wYjVBUFRhVmRMcnRpSGY3V002bGRER0tZTjlOcmUtbnpwTVhQQ2dlQV9sSUIwd1NBN00": "2026-12-20T14:07:32Z",
  "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about": "2026-12-20T14:07:32Z",
  "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads": "2026-12-20T14:07:32Z",
- "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all": "2026-12-20T14:07:32Z"
+ "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all": "2026-12-20T14:07:32Z",
+ "https://techmeme.com/261220/p11": "2026-12-20T15:08:06Z",
+ "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcms0eUpiOWUyUzhrcXNWVnNYQ2lvUll4bVA5Q09UbjN1bjRSX05QMUtmSUY5WDI2czlLUGI0SGJNeUJrV2xqRGZtWjRvSkhkUTZxengyLWRXcTVocjA2N05QV2U0X3p1eDlUQ2dVTVUwZS15V1NzdGd6dVA3ekNuZVBVbHdhTUVEdnl0VjA2bEdsdFA1elk3eUJwcm9kUkZhdFF0ancxLXZtdw": "2026-12-20T15:08:06Z",
+ "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONzNaWkMtRjZwSVZBanNpOXBqbzl0QUUyZ0lnUUlWbWJ0V3dYY2lsQjN1UWUtdVZSN1o0UnVXTW1DRmszQmYzSm1qRHVoUWNySExzdHlwMWUyM2FsSUFPX3FlT2VJS0dkV2xiYzc0VEgxYnhRNkcwNUUwYVNqeW9fSG9oLXhyOGU3QnduZ0Q5ZFQyOVNLVUdwRFdET1lFc21NOHpzSmJPaUxJVkU": "2026-12-20T15:08:06Z",
+ "https://news.google.com/rss/articles/CBMifkFVX3lxTE9MRWtMd3k1dzlSTWw5YU9PV1lxaVd1eUFaRkNZdWNrX0tTRmZPMGxIeUFZUlNPUl80UlFfcTRuNEwxTlV1c3lSWnEyNGpfMUZVQmlPTGN4bUk0d3dlQTNVNGpzUE0tRkVJampQVEdUa1ZBTGExazBTT1p1T1N2QQ": "2026-12-20T15:08:06Z",
+ "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVTlrWEVjYlp4aWtXWlVqTjFReHl2Rmk4RnVhSnN4dEVIUXJCaW1CTlRWdDhjbXE4ZkxaN3piZ2otVDJOM0djX1MyRUxheFVxbVROZjhVbFdoUVVPYzN0d29LMkd0dzl1NUZYYm1VR1c3UTVueWFmUXVzd204a1Q3SWlhNVdONWlGcmNndGxndU5pTUtWSkQtRG9TVlNZWWVz": "2026-12-20T15:08:06Z",
+ "https://news.google.com/rss/articles/CBMiygFBVV95cUxQQzFQUFRsdmdXTjdmZjQ0ckNKMVpXSUp6RUcxYlZJX0RENFB2cDZDUC1jekJjOXZCTW9xN3QtVmNqUWluYm1lem5FT3dhYjZPNlZsRmRvZEc2Y2VOTkVhSjUxVFNLWjd4akkwOENTaUluZmxJRlFxMUdidWx2RlRWWjQ3RjZSUEY3RmthOXFTTWpET1cwbUFYa3ZGTk1wck10U1ZRLXJ6eWJCU1BmbjRsc2xiVWdlR3BfX1NmR0JEd2EzdFZ0TjZuZTBB": "2026-12-20T15:08:06Z",
+ "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdW93U29ReVFvdm9xMUxUd1F5c2loOUY3YUJoX1VVcndJRzRPaldFa3Z2MEZRNjB6ekRtbE5QNFpDU1QxZkIwNjRuUXI0Qmc2UjFET1VVVmFsZi1XOG5ZaHlPX3lMU01CTUNNRWViOTBMakg0aFYwdEg3LVQteDZqSjdrZDJPMWp4MlJpVE02clFjbmJvcWlGYUxvTGh1TjNtNUZES3o4Z1pFenVsbnctTWxR": "2026-12-20T15:08:06Z",
+ "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBjdXR3cm5ia2tOYUNVU3JvWlZLSklDMTJrMUpRdHlVRUdubW5sV1ZwcHNwR0FZbE9WTFE4cDd6NlljY1dVdHRVQVlFRzFuS3ZwMnBWc3d3": "2026-12-20T15:08:06Z",
+ "https://news.google.com/rss/articles/CBMirAFBVV95cUxORktTbGZyb3k4Q29XenNENVQtUlJsdWJySW9YZ21aNmpwZGJxVGIwWmI4cEwwUnhqMXhSYVFWeUtPQVpoZER5RG4za3dOYUxJbmZrSmhoVU84cm03WWRSSFN0c3JGREZnbDQ0ck5qMzI0TDcyazJmLU4xM0dnV2JORkFVdXk5RXdHbnh5RkpnM0lkM0IteEsxb1JoSXRSaGwzUXU2allId0s4OFdx": "2026-12-20T15:08:06Z"
 }
