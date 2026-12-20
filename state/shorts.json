@@ -4966,7 +4966,7 @@
  {
   "id": "as-20261220-1028",
   "made_at": "2026-12-20T05:07:34Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Cinetic lets AI coding agents generate cinematic motion design videos and launch films from plain prompt instructions",
   "title": "Cinetic: AI Coding Agents Can Now Direct Launch Films",
   "description": "Cinetic is an open source skill that turns AI coding agents into motion designers. Give it a prompt to script, animate, and cut launch videos with editable source code.",
@@ -5010,10 +5010,11 @@
   "posted": {
    "youtube": {
     "id": "2tMZnP3fXLw",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/2tMZnP3fXLw",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-20T07:30:38Z"
  }
 ]
