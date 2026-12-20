@@ -4912,7 +4912,7 @@
  {
   "id": "as-20261220-0312",
   "made_at": "2026-12-19T21:52:44Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "bob: A 3D modeling and path-tracing engine built for AI agents that is up to 497x faster than Blender",
   "title": "Why Bob Builds 3D Scenes 200x Faster Than Blender",
   "description": "Bob is a lightweight 3D engine and path tracer designed specifically for AI agents. It gives agents instant geometry feedback to self-correct models in milliseconds.",
@@ -4956,10 +4956,11 @@
   "posted": {
    "youtube": {
     "id": "pvw93Y_7cRU",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/pvw93Y_7cRU",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-20T00:30:03Z"
  }
 ]
