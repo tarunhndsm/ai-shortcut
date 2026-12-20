@@ -5059,5 +5059,58 @@
   "breaking": false,
   "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261220-1720.mp4",
   "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261220-1720-sheet.jpg"
+ },
+ {
+  "id": "as-20261220-1737",
+  "made_at": "2026-12-20T12:12:15Z",
+  "status": "scheduled",
+  "story": "OpenTick releases a 130 KB open-source TradingView alternative with zero dependencies",
+  "title": "OpenTick: A 130 KB TradingView Alternative",
+  "description": "OpenTick is a lightweight, open-source alternative to TradingView written in Anthropic's Rattle. It delivers full charting and paper trading in an 8 MB memory footprint with zero dependencies. No subscriptions, ads, or API keys required.",
+  "tags": [
+   "OpenTick",
+   "TradingView",
+   "TradingView alternative",
+   "open source",
+   "financial charting",
+   "Anthropic Rattle",
+   "paper trading",
+   "self hosted"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#OpenSource",
+   "#Trading"
+  ],
+  "chip": "OPEN SOURCE",
+  "source": "https://github.com/RitOnchain/opentick",
+  "keys": [
+   "gh:ritonchain/opentick"
+  ],
+  "entity": "gh:ritonchain/opentick",
+  "duration": 27.775,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean, highly professional visual design with crisp graphics and excellent script alignment."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261220-1737.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261220-1737-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-20 20:00",
+  "due_at": "2026-12-20T14:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "AGCj37nPAQs",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/AGCj37nPAQs",
+    "via": "youtube"
+   }
+  }
  }
 ]
