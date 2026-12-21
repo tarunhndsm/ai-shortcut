@@ -5225,7 +5225,7 @@
  {
   "id": "as-20261221-1724",
   "made_at": "2026-12-21T12:07:41Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "NVIDIA released NOCA, an open-source computer-use agent and CLI for desktop, browser, and terminal automation",
   "title": "Nvidia NOCA: Open-Source AI That Controls Your Desktop",
   "description": "Nvidia just released NOCA, an open-source toolkit for AI agents that control desktop apps, browsers, and terminals. It runs agents inside an isolated sandbox to keep credentials safe while automating workflows across multiple virtual machines.",
@@ -5268,10 +5268,11 @@
   "posted": {
    "youtube": {
     "id": "p-DxYNSn2j8",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/p-DxYNSn2j8",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-21T14:30:15Z"
  }
 ]
