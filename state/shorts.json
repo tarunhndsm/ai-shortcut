@@ -5274,5 +5274,58 @@
    }
   },
   "posted_at": "2026-12-21T14:30:15Z"
+ },
+ {
+  "id": "as-20261222-0311",
+  "made_at": "2026-12-21T21:49:19Z",
+  "status": "scheduled",
+  "story": "Anthropic releases Claude Opus 5.6 and Claude Sonnet 5.6",
+  "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6",
+  "description": "Anthropic has released Claude Opus 5.6 and Sonnet 5.6 with major leaps in coding and reasoning benchmarks. Sonnet 5.6 is now the default free model on claude.ai.",
+  "tags": [
+   "Claude Opus 5.6",
+   "Claude Sonnet 5.6",
+   "Anthropic",
+   "Claude AI",
+   "AI coding",
+   "FrontierCode",
+   "Amazon Bedrock"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#ClaudeAI",
+   "#Anthropic"
+  ],
+  "chip": "LAUNCH",
+  "source": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws/",
+  "keys": [
+   "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
+   "https://anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  ],
+  "entity": "",
+  "duration": 28.27,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Excellent visual hierarchy, clean animations, readable typography, and strong consistency throughout."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261222-0311.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261222-0311-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-22 06:00",
+  "due_at": "2026-12-22T00:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "fa9l5A6XM1w",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/fa9l5A6XM1w",
+    "via": "youtube"
+   }
+  }
  }
 ]
