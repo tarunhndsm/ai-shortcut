@@ -5117,7 +5117,7 @@
  {
   "id": "as-20261221-0326",
   "made_at": "2026-12-20T22:02:51Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "VoiceStudio trends as an open-source, fully local ElevenLabs alternative for AI voice cloning and dubbing",
   "title": "VoiceStudio: The Local ElevenLabs Alternative",
   "description": "VoiceStudio runs voice cloning, voice design, and video dubbing entirely on your local machine across 646 languages. Here is how it works and the license catch you need to know.",
@@ -5161,10 +5161,11 @@
   "posted": {
    "youtube": {
     "id": "OBC5i8AYYgs",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/OBC5i8AYYgs",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-21T00:30:28Z"
  }
 ]
