@@ -5171,7 +5171,7 @@
  {
   "id": "as-20261221-1003",
   "made_at": "2026-12-21T04:42:08Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Divemakeup launched as a lightweight 30 MB open-source desktop app that brings real-time voice AI and live screen drawing to Mac, Windows, and Linux.",
   "title": "Divemakeup: Open-Source Skydive Alternative for Desktop",
   "description": "Divemakeup is a lightweight 30 MB open-source desktop copilot for Mac, Windows, and Linux. It pairs real-time voice with live screen drawing using your own API keys or local models.",
@@ -5215,10 +5215,11 @@
   "posted": {
    "youtube": {
     "id": "jhCaUT0Fr5g",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/jhCaUT0Fr5g",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-21T07:30:37Z"
  }
 ]
