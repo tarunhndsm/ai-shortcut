@@ -5167,5 +5167,58 @@
    }
   },
   "posted_at": "2026-12-21T00:30:28Z"
+ },
+ {
+  "id": "as-20261221-1003",
+  "made_at": "2026-12-21T04:42:08Z",
+  "status": "scheduled",
+  "story": "Divemakeup launched as a lightweight 30 MB open-source desktop app that brings real-time voice AI and live screen drawing to Mac, Windows, and Linux.",
+  "title": "Divemakeup: Open-Source Skydive Alternative for Desktop",
+  "description": "Divemakeup is a lightweight 30 MB open-source desktop copilot for Mac, Windows, and Linux. It pairs real-time voice with live screen drawing using your own API keys or local models.",
+  "tags": [
+   "divemakeup",
+   "openai skydive",
+   "open source ai",
+   "desktop ai",
+   "ai copilot",
+   "ollama",
+   "gemini live",
+   "developer tools"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#OpenSource",
+   "#AI"
+  ],
+  "chip": "OPEN SOURCE",
+  "source": "https://github.com/web-casa/divemakeup",
+  "keys": [
+   "gh:web-casa/divemakeup"
+  ],
+  "entity": "gh:web-casa/divemakeup",
+  "duration": 26.53,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean formatting, accurate visuals, and well-structured layout."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261221-1003.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261221-1003-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-21 13:00",
+  "due_at": "2026-12-21T07:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "jhCaUT0Fr5g",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/jhCaUT0Fr5g",
+    "via": "youtube"
+   }
+  }
  }
 ]
