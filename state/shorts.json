@@ -5387,7 +5387,7 @@
  {
   "id": "as-20261222-1731",
   "made_at": "2026-12-22T12:10:33Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "MacOverseas: Open-source tool unlocks Siri LLM and Apple Intelligence on restricted Macs",
   "title": "MacOverseas Unlocks Any AI Model in Siri on Mac",
   "description": "MacOverseas is an open-source macOS utility that diagnoses system restrictions and bridges Siri to Claude, DeepSeek, and custom models. Seven out of eight unlock features work without disabling SIP.",
@@ -5432,10 +5432,11 @@
   "posted": {
    "youtube": {
     "id": "J_yBlupV2Iw",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/J_yBlupV2Iw",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-22T14:30:05Z"
  }
 ]
