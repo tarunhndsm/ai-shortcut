@@ -5328,5 +5328,59 @@
    }
   },
   "posted_at": "2026-12-22T00:30:34Z"
+ },
+ {
+  "id": "as-20261222-1015",
+  "made_at": "2026-12-22T04:53:40Z",
+  "status": "scheduled",
+  "story": "Moonshot AI released Kimi K3.2 Flash, an ultra-fast frontier model optimized for document processing, deep research, and video editing.",
+  "title": "Kimi K3.2 Flash Brings 1M Context at Tiny Cost",
+  "description": "Moonshot AI launched Kimi K3.2 Flash, a lightweight model with a 1M context window. It supports image and video inputs at a fraction of frontier pricing for everyday automation.",
+  "tags": [
+   "Kimi K3.2 Flash",
+   "Kimi AI",
+   "Moonshot AI",
+   "AI models",
+   "1M context",
+   "API pricing",
+   "coding agent",
+   "LLM"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#Kimi",
+   "#ArtificialIntelligence"
+  ],
+  "chip": "NEW MODEL",
+  "source": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+  "keys": [
+   "https://kimi.ai/blog/kimi-k3-2-flash",
+   "https://techmeme.com/261221/p51"
+  ],
+  "entity": "",
+  "duration": 27.144,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean visual design matching the script well, highly professional AI short."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261222-1015.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261222-1015-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-22 13:00",
+  "due_at": "2026-12-22T07:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "nURwIowzfH8",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/nURwIowzfH8",
+    "via": "youtube"
+   }
+  }
  }
 ]
