@@ -5496,7 +5496,7 @@
  {
   "id": "as-20261223-1001",
   "made_at": "2026-12-23T04:43:15Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Google open-sourced GNM, a parametric 3D human modeling and face perception framework",
   "title": "Google Open-Sources GNM for Real-Time 3D Avatars",
   "description": "Google released GNM, an open-source parametric framework for creating 3D head avatars and tracking motion from monocular video. It includes fine-grained control over facial features and supports PyTorch, JAX, and TensorFlow.",
@@ -5540,10 +5540,11 @@
   "posted": {
    "youtube": {
     "id": "PrL9hrGEXdM",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/PrL9hrGEXdM",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-23T07:30:34Z"
  }
 ]
