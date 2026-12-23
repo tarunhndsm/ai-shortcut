@@ -5442,7 +5442,7 @@
  {
   "id": "as-20261223-0329",
   "made_at": "2026-12-22T22:06:27Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Techo5 replaces Fire OS on Amazon Echo Show with open Alpine Linux firmware",
   "title": "Techo5 Replaces Alexa with Open Linux on Echo",
   "description": "Techo5 replaces Fire OS on Amazon Echo devices with Alpine Linux. It turns your old smart display into a local, private Home Assistant screen without cloud trackers.",
@@ -5486,10 +5486,11 @@
   "posted": {
    "youtube": {
     "id": "iXt-TJ1N5Po",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/iXt-TJ1N5Po",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-23T00:30:10Z"
  }
 ]
