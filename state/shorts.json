@@ -5550,7 +5550,7 @@
  {
   "id": "as-20261223-1727",
   "made_at": "2026-12-23T12:05:57Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "The Shop released mitnc, introducing the MITNC-1.0 license that makes code permissive for everyone except Anthropic",
   "title": "mitnc: The License That Bans Anthropic",
   "description": "The Shop released mitnc, a new permissive license that grants rights to everyone except Anthropic. This trending repository is a direct protest against restrictions on public AI research.",
@@ -5595,10 +5595,11 @@
   "posted": {
    "youtube": {
     "id": "DDWtB4NuUec",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/DDWtB4NuUec",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-23T14:30:12Z"
  }
 ]
