@@ -5601,5 +5601,57 @@
    }
   },
   "posted_at": "2026-12-23T14:30:12Z"
+ },
+ {
+  "id": "as-20261224-0310",
+  "made_at": "2026-12-23T21:47:41Z",
+  "status": "scheduled",
+  "story": "Deep-Live-Cam enables real-time webcam face swapping and single-image video deepfakes",
+  "title": "Deep Live Cam: Swap Your Face Live on Video Calls",
+  "description": "Deep Live Cam allows real-time webcam face swapping using just a single photo. Learn how this open source Python tool handles live video masking on local hardware.",
+  "tags": [
+   "Deep Live Cam",
+   "AI face swap",
+   "real time deepfake",
+   "Python",
+   "open source AI",
+   "webcam face swap",
+   "AI tool"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#AI",
+   "#OpenSource"
+  ],
+  "chip": "TRENDING REPO",
+  "source": "https://github.com/hacksider/Deep-Live-Cam",
+  "keys": [
+   "gh:hacksider/deep-live-cam"
+  ],
+  "entity": "gh:hacksider/deep-live-cam",
+  "duration": 27.805,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.6-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean visual presentation, clear text layout, and good alignment with the script."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261224-0310.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261224-0310-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-24 06:00",
+  "due_at": "2026-12-24T00:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "Iho2lITqVjc",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/Iho2lITqVjc",
+    "via": "youtube"
+   }
+  }
  }
 ]
