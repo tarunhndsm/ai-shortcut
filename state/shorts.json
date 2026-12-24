@@ -5708,5 +5708,57 @@
    }
   },
   "posted_at": "2026-12-24T07:30:38Z"
+ },
+ {
+  "id": "as-20261224-1712",
+  "made_at": "2026-12-24T11:50:32Z",
+  "status": "scheduled",
+  "story": "Neutrino-2 packs frontier 26B AI reasoning capabilities into a lightweight 4.8 GB local model",
+  "title": "Inkling-2-Mini Gets Compressed: Frontier Reasoning in 4.8 GB",
+  "description": "Neutrino-2 compresses the 26.4B Inkling-2-Mini model down to 4.8 GB while retaining 98.8% of its original accuracy. Discover how it delivers over 100 tokens per second locally on standard consumer laptops.",
+  "tags": [
+   "Inkling-2-Mini",
+   "Neutrino-2",
+   "Local AI",
+   "Machine Learning",
+   "Open Source",
+   "MacBook Air",
+   "AI Models"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#AI",
+   "#LocalAI"
+  ],
+  "chip": "NEW MODEL",
+  "source": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+  "keys": [
+   "https://fermionresearch.com/research/neutrino-2"
+  ],
+  "entity": "",
+  "duration": 28.27,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.6-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean, highly professional graphics with excellent typography and chart visualizations."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261224-1712.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261224-1712-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-24 20:00",
+  "due_at": "2026-12-24T14:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "1nRt3sQsECA",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/1nRt3sQsECA",
+    "via": "youtube"
+   }
+  }
  }
 ]
