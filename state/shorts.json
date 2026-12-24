@@ -5761,5 +5761,49 @@
    }
   },
   "posted_at": "2026-12-24T14:30:11Z"
+ },
+ {
+  "id": "as-20261225-0328",
+  "made_at": "2026-12-24T22:06:39Z",
+  "status": "rejected",
+  "story": "Nvidia CEO Jensen Huang announced Nvidia is pivoting to become a frontier AI model company",
+  "title": "Why Nvidia Is Becoming an AI Model Company",
+  "description": "Jensen Huang announced Nvidia is pivoting to become a frontier AI model company. Instead of competing with general chatbots, Nvidia is releasing specialized open-model lines for partners to fine-tune.",
+  "tags": [
+   "Nvidia",
+   "Jensen Huang",
+   "Nemotron",
+   "Frontier AI",
+   "Open Source AI",
+   "Mistral AI",
+   "AI News",
+   "Artificial Intelligence"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#Nvidia",
+   "#ArtificialIntelligence"
+  ],
+  "chip": "AI NEWS",
+  "source": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+  "keys": [
+   "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+  ],
+  "entity": "",
+  "duration": 30.525,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 6,
+   "publish": false,
+   "defects": [
+    "Graphic element clipping/overlap in frames 5 and 6: the mock article UI has overlapping text with the browser address bar in frame 5, and the main article headline is completely cut off at the top container edge in frame 6."
+   ],
+   "notes": "The mock article card in frames 5 and 6 has severe rendering/clipping defects with cutoff and overlapping text."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261225-0328.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261225-0328-sheet.jpg"
  }
 ]
