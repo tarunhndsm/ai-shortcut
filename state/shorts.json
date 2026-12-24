@@ -5712,7 +5712,7 @@
  {
   "id": "as-20261224-1712",
   "made_at": "2026-12-24T11:50:32Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Neutrino-2 packs frontier 26B AI reasoning capabilities into a lightweight 4.8 GB local model",
   "title": "Inkling-2-Mini Gets Compressed: Frontier Reasoning in 4.8 GB",
   "description": "Neutrino-2 compresses the 26.4B Inkling-2-Mini model down to 4.8 GB while retaining 98.8% of its original accuracy. Discover how it delivers over 100 tokens per second locally on standard consumer laptops.",
@@ -5755,10 +5755,11 @@
   "posted": {
    "youtube": {
     "id": "1nRt3sQsECA",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/1nRt3sQsECA",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-24T14:30:11Z"
  }
 ]
