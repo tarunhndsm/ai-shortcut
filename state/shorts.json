@@ -5805,5 +5805,49 @@
   "breaking": false,
   "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261225-0328.mp4",
   "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261225-0328-sheet.jpg"
+ },
+ {
+  "id": "as-20261225-0358",
+  "made_at": "2026-12-24T22:36:21Z",
+  "status": "rejected",
+  "story": "OpenAI updated Codex to actively refuse generating original music through MIDI, sheet music, or code",
+  "title": "Why OpenAI Codex Just Banned MIDI Music Generation",
+  "description": "OpenAI has updated Codex to actively refuse composing original music through MIDI, notation, or code. Developers and musicians are speaking out as model guardrails force generated audio instead.",
+  "tags": [
+   "OpenAI",
+   "Codex",
+   "MIDI",
+   "AI Music",
+   "GitHub",
+   "Developer Tools",
+   "AI News"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#OpenAI",
+   "#Codex"
+  ],
+  "chip": "AI NEWS",
+  "source": "https://github.com/openai/codex/issues/70477",
+  "keys": [
+   "https://github.com/openai/codex/issues/70477",
+   "https://reddit.com/r/codex/s/Tgrc4tzo4a"
+  ],
+  "entity": "",
+  "duration": 27.73,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.6-flash",
+  "problems": [],
+  "judge": {
+   "score": 7,
+   "publish": false,
+   "defects": [
+    "Frame 4: top text in the GitHub UI frame is clipped by the window header"
+   ],
+   "notes": "Sleek presentation and typography, but text inside the screenshot in Frame 4 is cut off."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261225-0358.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261225-0358-sheet.jpg"
  }
 ]
