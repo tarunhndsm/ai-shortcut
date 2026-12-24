@@ -5849,5 +5849,58 @@
   "breaking": false,
   "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261225-0358.mp4",
   "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261225-0358-sheet.jpg"
+ },
+ {
+  "id": "as-20261225-0428",
+  "made_at": "2026-12-24T23:01:37Z",
+  "status": "scheduled",
+  "story": "T3 Code launches a cross-platform control center to steer Claude Code and Codex from your phone",
+  "title": "Control Claude Code From Your Phone with T3 Code",
+  "description": "T3 Code is an open-source control plane that lets you run and steer coding agents from your phone or browser. It works directly with your existing agent logins without reselling tokens.",
+  "tags": [
+   "t3code",
+   "claude code",
+   "ai agents",
+   "coding agents",
+   "developer tools",
+   "open source",
+   "github",
+   "programming"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#CodingAgents",
+   "#OpenSource"
+  ],
+  "chip": "OPEN SOURCE",
+  "source": "https://github.com/pingdotgg/t3code",
+  "keys": [
+   "gh:pingdotgg/t3code"
+  ],
+  "entity": "gh:pingdotgg/t3code",
+  "duration": 21.99,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean visual presentation, accurate graphic updates matching script beats, and easy-to-read typography."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261225-0428.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261225-0428-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-25 06:00",
+  "due_at": "2026-12-25T00:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "PDD3DqZ0vv4",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/PDD3DqZ0vv4",
+    "via": "youtube"
+   }
+  }
  }
 ]
