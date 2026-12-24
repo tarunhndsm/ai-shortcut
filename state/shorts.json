@@ -5605,7 +5605,7 @@
  {
   "id": "as-20261224-0310",
   "made_at": "2026-12-23T21:47:41Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Deep-Live-Cam enables real-time webcam face swapping and single-image video deepfakes",
   "title": "Deep Live Cam: Swap Your Face Live on Video Calls",
   "description": "Deep Live Cam allows real-time webcam face swapping using just a single photo. Learn how this open source Python tool handles live video masking on local hardware.",
@@ -5648,10 +5648,11 @@
   "posted": {
    "youtube": {
     "id": "Iho2lITqVjc",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/Iho2lITqVjc",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-24T00:30:21Z"
  }
 ]
