@@ -5658,7 +5658,7 @@
  {
   "id": "as-20261224-1005",
   "made_at": "2026-12-24T04:44:05Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Skyfall is a local-first macOS computer-use agent powered by Gemma and Apple Core AI that controls your desktop offline.",
   "title": "Skyfall: Private Offline AI Agent for macOS",
   "description": "Skyfall is a local-first macOS computer-use agent powered by Gemma and Apple Core AI. It controls your desktop offline without sending screen data to the cloud.",
@@ -5702,10 +5702,11 @@
   "posted": {
    "youtube": {
     "id": "uEn4FrrCmLA",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/uEn4FrrCmLA",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-24T07:30:38Z"
  }
 ]
