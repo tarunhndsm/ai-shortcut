@@ -5903,5 +5903,57 @@
    }
   },
   "posted_at": "2026-12-25T00:30:33Z"
+ },
+ {
+  "id": "as-20261225-1029",
+  "made_at": "2026-12-25T05:05:47Z",
+  "status": "scheduled",
+  "story": "Apple released FLiTo, an open-source AI model that converts 2D images into 3D objects.",
+  "title": "Apple FLiTo: Instant 2D Image to 3D Model Generation",
+  "description": "Apple released FLiTo, an open-source model that turns 2D images into 3D assets in seconds. It generates 3D Gaussians and meshes on GPUs or Apple Silicon MacBooks. Discover how fast this distilled image-to-3D pipeline runs.",
+  "tags": [
+   "FLiTo",
+   "Apple AI",
+   "3D Generation",
+   "Image to 3D",
+   "Gaussian Splatting",
+   "Open Source AI",
+   "AI Shortcut"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#AppleAI",
+   "#3DGen"
+  ],
+  "chip": "OPEN SOURCE",
+  "source": "https://huggingface.co/apple/FLiTo",
+  "keys": [
+   "hf:apple/flito"
+  ],
+  "entity": "hf:apple/flito",
+  "duration": 25.675,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.6-flash",
+  "problems": [],
+  "judge": {
+   "score": 10,
+   "publish": true,
+   "defects": [],
+   "notes": "Professional layout with clear visuals, perfect alignment, and accurate text matching the script."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261225-1029.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261225-1029-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-25 13:00",
+  "due_at": "2026-12-25T07:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "cIJl2CcdZCQ",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/cIJl2CcdZCQ",
+    "via": "youtube"
+   }
+  }
  }
 ]
