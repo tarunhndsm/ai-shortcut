@@ -5960,7 +5960,7 @@
  {
   "id": "as-20261225-1719",
   "made_at": "2026-12-25T11:54:01Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Inferrax uses Rust and Metal 4.1 to run 95B MoE LLMs in under 23 GB RAM on Apple Silicon",
   "title": "Inferrax Runs 95B AI Models Locally on Mac",
   "description": "Inferrax is a native Rust and Metal 4.1 engine built to run 95B MoE models in under 23 GB RAM on Apple Silicon. By selectively caching active experts, it delivers fast inference without thrashing macOS swap memory.",
@@ -6006,10 +6006,11 @@
   "posted": {
    "youtube": {
     "id": "33FkFbi_u4k",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/33FkFbi_u4k",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-25T14:30:33Z"
  }
 ]
