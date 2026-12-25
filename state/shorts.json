@@ -6012,5 +6012,58 @@
    }
   },
   "posted_at": "2026-12-25T14:30:33Z"
+ },
+ {
+  "id": "as-20261226-0321",
+  "made_at": "2026-12-25T21:56:24Z",
+  "status": "scheduled",
+  "story": "Magpie pools all your paid AI subscriptions into one unified endpoint and auto-swaps when rate limits hit",
+  "title": "Never Hit AI Limits Again: Magpie Pools All Plans",
+  "description": "Magpie is an open-source gateway that pools your ChatGPT, Claude, and Copilot subscriptions into one endpoint. When an account runs out of quota, it auto-swaps to keep your coding sessions alive.",
+  "tags": [
+   "Magpie",
+   "Claude Code",
+   "ChatGPT",
+   "GitHub Copilot",
+   "AI agents",
+   "LLM routing",
+   "open source AI",
+   "developer tools"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#DeveloperTools",
+   "#OpenSource"
+  ],
+  "chip": "FREE TOOL",
+  "source": "https://github.com/yetone/magpie",
+  "keys": [
+   "gh:yetone/magpie"
+  ],
+  "entity": "gh:yetone/magpie",
+  "duration": 25.14,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean, highly professional layout with crisp UI graphics and well-synchronized captions."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261226-0321.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261226-0321-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-26 06:00",
+  "due_at": "2026-12-26T00:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "4vh9FbCDm_U",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/4vh9FbCDm_U",
+    "via": "youtube"
+   }
+  }
  }
 ]
