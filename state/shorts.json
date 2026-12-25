@@ -5853,7 +5853,7 @@
  {
   "id": "as-20261225-0428",
   "made_at": "2026-12-24T23:01:37Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "T3 Code launches a cross-platform control center to steer Claude Code and Codex from your phone",
   "title": "Control Claude Code From Your Phone with T3 Code",
   "description": "T3 Code is an open-source control plane that lets you run and steer coding agents from your phone or browser. It works directly with your existing agent logins without reselling tokens.",
@@ -5897,10 +5897,11 @@
   "posted": {
    "youtube": {
     "id": "PDD3DqZ0vv4",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/PDD3DqZ0vv4",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-25T00:30:33Z"
  }
 ]
