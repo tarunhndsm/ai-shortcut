@@ -6123,7 +6123,7 @@
  {
   "id": "as-20261226-1720",
   "made_at": "2026-12-26T11:59:39Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Tencent releases Hy4.1 Flash, an open-weight model optimized for office tasks and computer use",
   "title": "Hy4.1 Flash: Tencent's Cheap Open AI for Desktop Work",
   "description": "Tencent released Hy4.1 Flash, an open-weight model built for office work and computer use. It features a 1M token context window and runs tasks at a fraction of the cost of larger models.",
@@ -6168,10 +6168,11 @@
   "posted": {
    "youtube": {
     "id": "mNUyob0H4sA",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/mNUyob0H4sA",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-26T14:30:23Z"
  }
 ]
