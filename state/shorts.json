@@ -6119,5 +6119,59 @@
    }
   },
   "posted_at": "2026-12-26T07:30:27Z"
+ },
+ {
+  "id": "as-20261226-1720",
+  "made_at": "2026-12-26T11:59:39Z",
+  "status": "scheduled",
+  "story": "Tencent releases Hy4.1 Flash, an open-weight model optimized for office tasks and computer use",
+  "title": "Hy4.1 Flash: Tencent's Cheap Open AI for Desktop Work",
+  "description": "Tencent released Hy4.1 Flash, an open-weight model built for office work and computer use. It features a 1M token context window and runs tasks at a fraction of the cost of larger models.",
+  "tags": [
+   "Hy4.1 Flash",
+   "Tencent",
+   "AI Shortcut",
+   "Open Source AI",
+   "Computer Use AI",
+   "AI Office Automation",
+   "Hugging Face",
+   "Machine Learning"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#AI",
+   "#OpenSource"
+  ],
+  "chip": "OPEN SOURCE",
+  "source": "https://huggingface.co/tencent/Hy4.1-flash",
+  "keys": [
+   "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less",
+   "hf:tencent/hy4.1-flash"
+  ],
+  "entity": "",
+  "duration": 28.283,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.6-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean, highly professional motion graphics design that accurately represents the script."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261226-1720.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261226-1720-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-26 20:00",
+  "due_at": "2026-12-26T14:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "mNUyob0H4sA",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/mNUyob0H4sA",
+    "via": "youtube"
+   }
+  }
  }
 ]
