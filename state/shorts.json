@@ -6066,5 +6066,57 @@
    }
   },
   "posted_at": "2026-12-26T00:30:27Z"
+ },
+ {
+  "id": "as-20261226-1021",
+  "made_at": "2026-12-26T05:08:37Z",
+  "status": "scheduled",
+  "story": "Alma provides a native cross-platform GUI to run and manage AI agents on desktop and mobile.",
+  "title": "Alma: Manage your AI agents from desktop and phone",
+  "description": "Alma is a cross-platform GUI that lets you monitor and run AI agents on macOS, Windows, Linux, iOS, and Android. It connects desktop agents to mobile through end-to-end encrypted relays.",
+  "tags": [
+   "Alma",
+   "AI Agents",
+   "Open Source",
+   "Developer Tools",
+   "Coding Assistants",
+   "Mobile AI",
+   "Go"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#AI",
+   "#DeveloperTools"
+  ],
+  "chip": "TRENDING REPO",
+  "source": "https://github.com/yetone/alma",
+  "keys": [
+   "gh:yetone/alma"
+  ],
+  "entity": "gh:yetone/alma",
+  "duration": 21.445,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.5-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean visual design with sharp card graphics, excellent contrast, and flawless presentation."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261226-1021.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261226-1021-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-26 13:00",
+  "due_at": "2026-12-26T07:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "9Kfbsv0x_BA",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/9Kfbsv0x_BA",
+    "via": "youtube"
+   }
+  }
  }
 ]
