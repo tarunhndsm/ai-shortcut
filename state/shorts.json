@@ -6016,7 +6016,7 @@
  {
   "id": "as-20261226-0321",
   "made_at": "2026-12-25T21:56:24Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Magpie pools all your paid AI subscriptions into one unified endpoint and auto-swaps when rate limits hit",
   "title": "Never Hit AI Limits Again: Magpie Pools All Plans",
   "description": "Magpie is an open-source gateway that pools your ChatGPT, Claude, and Copilot subscriptions into one endpoint. When an account runs out of quota, it auto-swaps to keep your coding sessions alive.",
@@ -6060,10 +6060,11 @@
   "posted": {
    "youtube": {
     "id": "4vh9FbCDm_U",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/4vh9FbCDm_U",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-26T00:30:27Z"
  }
 ]
