@@ -6174,5 +6174,58 @@
    }
   },
   "posted_at": "2026-12-26T14:30:23Z"
+ },
+ {
+  "id": "as-20261227-0316",
+  "made_at": "2026-12-26T21:52:37Z",
+  "status": "scheduled",
+  "story": "Agent Sprite Forge turns text prompts into 2D game sprites, maps, and playable browser games",
+  "title": "Agent Sprite Forge Turns Prompts into Playable Games",
+  "description": "Agent Sprite Forge equips AI coding agents to generate 2D sprites, animations, and playable HTML browser games. Here is how it automates retro game art from a single still.",
+  "tags": [
+   "Agent Sprite Forge",
+   "pixel art",
+   "AI game dev",
+   "Claude Code",
+   "Codex",
+   "Godot",
+   "open source AI",
+   "gamedev"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#GameDev",
+   "#OpenSource"
+  ],
+  "chip": "TRENDING REPO",
+  "source": "https://github.com/0x0funky/agent-sprite-forge",
+  "keys": [
+   "gh:0x0funky/agent-sprite-forge"
+  ],
+  "entity": "gh:0x0funky/agent-sprite-forge",
+  "duration": 28.6,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean design, high contrast formatting, and smooth alignment with the script throughout."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261227-0316.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261227-0316-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-27 06:00",
+  "due_at": "2026-12-27T00:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "FH0o_1kNzVY",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/FH0o_1kNzVY",
+    "via": "youtube"
+   }
+  }
  }
 ]
