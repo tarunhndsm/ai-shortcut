@@ -6070,7 +6070,7 @@
  {
   "id": "as-20261226-1021",
   "made_at": "2026-12-26T05:08:37Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Alma provides a native cross-platform GUI to run and manage AI agents on desktop and mobile.",
   "title": "Alma: Manage your AI agents from desktop and phone",
   "description": "Alma is a cross-platform GUI that lets you monitor and run AI agents on macOS, Windows, Linux, iOS, and Android. It connects desktop agents to mobile through end-to-end encrypted relays.",
@@ -6113,10 +6113,11 @@
   "posted": {
    "youtube": {
     "id": "9Kfbsv0x_BA",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/9Kfbsv0x_BA",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-26T07:30:27Z"
  }
 ]
