@@ -6232,7 +6232,7 @@
  {
   "id": "as-20261227-1005",
   "made_at": "2026-12-27T04:44:48Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "OmniRoute pools 541 providers to give you ~11.8B free tokens a month through a single OpenAI-compatible endpoint.",
   "title": "Get 11.8B free AI tokens with OmniRoute",
   "description": "Stop paying for individual API keys. OmniRoute pools over 500 providers into one OpenAI-compatible endpoint, giving you access to billions of free tokens and hundreds of models.",
@@ -6277,10 +6277,11 @@
   "posted": {
    "youtube": {
     "id": "ml0F6MQtkNw",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/ml0F6MQtkNw",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-27T07:30:34Z"
  }
 ]
