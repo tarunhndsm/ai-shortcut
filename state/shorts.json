@@ -6337,5 +6337,58 @@
    }
   },
   "posted_at": "2026-12-27T14:30:36Z"
+ },
+ {
+  "id": "as-20261228-0324",
+  "made_at": "2026-12-27T21:59:13Z",
+  "status": "scheduled",
+  "story": "HeyGen open-sources HyperFrames, an AI video editor you can control with AI agents or code",
+  "title": "HyperFrames: HeyGen Open-Sources Code-Based AI Video Editing",
+  "description": "HeyGen open-sourced HyperFrames, a video editing framework that turns HTML, CSS, and animations into MP4 clips. It works with terminal commands, AI coding agents like Claude Code, or browser tools.",
+  "tags": [
+   "HyperFrames",
+   "HeyGen",
+   "AI Video Editor",
+   "Open Source AI",
+   "Claude Code",
+   "HTML to Video",
+   "Developer Tools",
+   "AI Shortcut"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#HyperFrames",
+   "#AIVideo"
+  ],
+  "chip": "OPEN SOURCE",
+  "source": "https://github.com/heygen-com/hyperframes",
+  "keys": [
+   "gh:heygen-com/hyperframes"
+  ],
+  "entity": "gh:heygen-com/hyperframes",
+  "duration": 26.53,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.6-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "High quality video aesthetic with clean visual elements, clear typography, and accurate script alignment."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261228-0324.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261228-0324-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-28 06:00",
+  "due_at": "2026-12-28T00:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "lKnsrp8UDmg",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/lKnsrp8UDmg",
+    "via": "youtube"
+   }
+  }
  }
 ]
