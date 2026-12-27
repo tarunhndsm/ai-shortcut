@@ -6178,7 +6178,7 @@
  {
   "id": "as-20261227-0316",
   "made_at": "2026-12-26T21:52:37Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Agent Sprite Forge turns text prompts into 2D game sprites, maps, and playable browser games",
   "title": "Agent Sprite Forge Turns Prompts into Playable Games",
   "description": "Agent Sprite Forge equips AI coding agents to generate 2D sprites, animations, and playable HTML browser games. Here is how it automates retro game art from a single still.",
@@ -6222,10 +6222,11 @@
   "posted": {
    "youtube": {
     "id": "FH0o_1kNzVY",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/FH0o_1kNzVY",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-27T00:30:33Z"
  }
 ]
