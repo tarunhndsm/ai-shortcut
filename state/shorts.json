@@ -6287,7 +6287,7 @@
  {
   "id": "as-20261227-1701",
   "made_at": "2026-12-27T11:37:42Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Panniantong/Agent-Reach gives AI agents eyes and search power across Reddit, YouTube, GitHub, and Twitter with zero API fees.",
   "title": "Give your AI agents eyes on social media with Agent-Reach",
   "description": "Agent-Reach is a free open-source tool that gives AI agents access to Reddit, YouTube, and Twitter without API fees. It connects your LLM to login-walled content and structured social data.",
@@ -6331,10 +6331,11 @@
   "posted": {
    "youtube": {
     "id": "dFNT8Yh8HGE",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/dFNT8Yh8HGE",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-27T14:30:36Z"
  }
 ]
