@@ -6228,5 +6228,59 @@
    }
   },
   "posted_at": "2026-12-27T00:30:33Z"
+ },
+ {
+  "id": "as-20261227-1005",
+  "made_at": "2026-12-27T04:44:48Z",
+  "status": "scheduled",
+  "story": "OmniRoute pools 541 providers to give you ~11.8B free tokens a month through a single OpenAI-compatible endpoint.",
+  "title": "Get 11.8B free AI tokens with OmniRoute",
+  "description": "Stop paying for individual API keys. OmniRoute pools over 500 providers into one OpenAI-compatible endpoint, giving you access to billions of free tokens and hundreds of models.",
+  "tags": [
+   "OmniRoute",
+   "free ai tokens",
+   "ai gateway",
+   "llm router",
+   "cursor ai",
+   "claude code",
+   "open source ai",
+   "developer tools"
+  ],
+  "hashtags": [
+   "#OmniRoute",
+   "#FreeAI",
+   "#Shorts"
+  ],
+  "chip": "OPEN SOURCE",
+  "source": "https://github.com/cheaper-inference/OmniRoute",
+  "keys": [
+   "gh:cheaper-inference/omniroute",
+   "gh:future-agi/future-agi"
+  ],
+  "entity": "gh:cheaper-inference/omniroute",
+  "duration": 26.08,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3-flash-preview",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean layout, high production quality, and perfectly synchronized text and visuals."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261227-1005.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261227-1005-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-27 13:00",
+  "due_at": "2026-12-27T07:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "ml0F6MQtkNw",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/ml0F6MQtkNw",
+    "via": "youtube"
+   }
+  }
  }
 ]
