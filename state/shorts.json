@@ -6283,5 +6283,58 @@
    }
   },
   "posted_at": "2026-12-27T07:30:34Z"
+ },
+ {
+  "id": "as-20261227-1701",
+  "made_at": "2026-12-27T11:37:42Z",
+  "status": "scheduled",
+  "story": "Panniantong/Agent-Reach gives AI agents eyes and search power across Reddit, YouTube, GitHub, and Twitter with zero API fees.",
+  "title": "Give your AI agents eyes on social media with Agent-Reach",
+  "description": "Agent-Reach is a free open-source tool that gives AI agents access to Reddit, YouTube, and Twitter without API fees. It connects your LLM to login-walled content and structured social data.",
+  "tags": [
+   "Agent-Reach",
+   "AI Agent",
+   "Claude Code",
+   "Cursor AI",
+   "Web Scraping",
+   "Open Source",
+   "GitHub Trending",
+   "AI Search"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#AIAgent",
+   "#OpenSource"
+  ],
+  "chip": "TRENDING REPO",
+  "source": "https://github.com/Panniantong/Agent-Reach",
+  "keys": [
+   "gh:panniantong/agent-reach"
+  ],
+  "entity": "gh:panniantong/agent-reach",
+  "duration": 30.955,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3-flash-preview",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Well-formatted visual layout with clear text and correct scene progression."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261227-1701.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261227-1701-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-27 20:00",
+  "due_at": "2026-12-27T14:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "dFNT8Yh8HGE",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/dFNT8Yh8HGE",
+    "via": "youtube"
+   }
+  }
  }
 ]
