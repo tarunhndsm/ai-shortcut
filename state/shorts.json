@@ -6391,5 +6391,58 @@
    }
   },
   "posted_at": "2026-12-28T00:30:20Z"
+ },
+ {
+  "id": "as-20261228-1023",
+  "made_at": "2026-12-28T05:04:10Z",
+  "status": "scheduled",
+  "story": "AI Pose Gallery releases a 1,000-character reference workbench for consistent AI image generation",
+  "title": "AI Pose Gallery: Keep AI Characters Consistent for Free",
+  "description": "AI Pose Gallery is an open-source character reference workbench featuring 1,000 character sheets and over 14,000 local images. It provides 3-view turnarounds, depth maps, and outfit breakdowns that connect directly to ComfyUI, Gemini, Qwen, and Doubao.",
+  "tags": [
+   "AI Pose Gallery",
+   "ComfyUI",
+   "AI character design",
+   "consistent characters",
+   "AI art tool",
+   "OpenAI GPT Image",
+   "Google Gemini AI",
+   "open source AI"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#AIArt",
+   "#ComfyUI"
+  ],
+  "chip": "OPEN SOURCE",
+  "source": "https://github.com/anhao/ai-pose-gallery-zh",
+  "keys": [
+   "gh:anhao/ai-pose-gallery-zh"
+  ],
+  "entity": "gh:anhao/ai-pose-gallery-zh",
+  "duration": 28.17,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.5-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean, highly professional visual design with crisp typography and well-formatted UI elements."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261228-1023.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261228-1023-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-28 13:00",
+  "due_at": "2026-12-28T07:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "xffzf-VvQfM",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/xffzf-VvQfM",
+    "via": "youtube"
+   }
+  }
  }
 ]
