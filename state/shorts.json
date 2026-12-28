@@ -6445,5 +6445,58 @@
    }
   },
   "posted_at": "2026-12-28T07:30:28Z"
+ },
+ {
+  "id": "as-20261228-1726",
+  "made_at": "2026-12-28T12:02:42Z",
+  "status": "scheduled",
+  "story": "Horizon builds a personal AI news radar that filters out noise from your daily feeds",
+  "title": "How Horizon Replaces Your Daily Feed Doomscroll",
+  "description": "Horizon is an open-source AI news radar that aggregates sources like Reddit, Hacker News, and RSS into a filtered briefing. It scores articles from zero to ten and delivers curated digests locally.",
+  "tags": [
+   "Horizon",
+   "AI news",
+   "feed aggregator",
+   "open source AI",
+   "Python",
+   "tech news",
+   "developer tools",
+   "productivity"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#AI",
+   "#OpenSource"
+  ],
+  "chip": "TRENDING REPO",
+  "source": "https://github.com/Thysrael/Horizon",
+  "keys": [
+   "gh:thysrael/horizon"
+  ],
+  "entity": "gh:thysrael/horizon",
+  "duration": 26.06,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean design, high contrast, readable graphics, and smooth animated elements matching the narration well."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261228-1726.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261228-1726-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-28 20:00",
+  "due_at": "2026-12-28T14:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "t0VMJE5Np_4",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/t0VMJE5Np_4",
+    "via": "youtube"
+   }
+  }
  }
 ]
