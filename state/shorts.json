@@ -6395,7 +6395,7 @@
  {
   "id": "as-20261228-1023",
   "made_at": "2026-12-28T05:04:10Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "AI Pose Gallery releases a 1,000-character reference workbench for consistent AI image generation",
   "title": "AI Pose Gallery: Keep AI Characters Consistent for Free",
   "description": "AI Pose Gallery is an open-source character reference workbench featuring 1,000 character sheets and over 14,000 local images. It provides 3-view turnarounds, depth maps, and outfit breakdowns that connect directly to ComfyUI, Gemini, Qwen, and Doubao.",
@@ -6439,10 +6439,11 @@
   "posted": {
    "youtube": {
     "id": "xffzf-VvQfM",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/xffzf-VvQfM",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-28T07:30:28Z"
  }
 ]
