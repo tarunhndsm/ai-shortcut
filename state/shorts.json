@@ -6449,7 +6449,7 @@
  {
   "id": "as-20261228-1726",
   "made_at": "2026-12-28T12:02:42Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Horizon builds a personal AI news radar that filters out noise from your daily feeds",
   "title": "How Horizon Replaces Your Daily Feed Doomscroll",
   "description": "Horizon is an open-source AI news radar that aggregates sources like Reddit, Hacker News, and RSS into a filtered briefing. It scores articles from zero to ten and delivers curated digests locally.",
@@ -6493,10 +6493,11 @@
   "posted": {
    "youtube": {
     "id": "t0VMJE5Np_4",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/t0VMJE5Np_4",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-28T14:30:08Z"
  }
 ]
