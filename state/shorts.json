@@ -6596,5 +6596,58 @@
   "breaking": false,
   "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261229-1015.mp4",
   "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261229-1015-sheet.jpg"
+ },
+ {
+  "id": "as-20261229-1045",
+  "made_at": "2026-12-29T05:19:51Z",
+  "status": "scheduled",
+  "story": "OpenBMB releases VoxCPM2, an open-source voice AI model for multilingual speech, custom voice design, and zero-shot voice cloning",
+  "title": "VoxCPM2 Clones and Designs Voices Locally",
+  "description": "OpenBMB released VoxCPM2, an open-source speech model with voice design and controllable cloning. It supports 30 languages and runs locally on consumer GPUs.",
+  "tags": [
+   "VoxCPM2",
+   "OpenBMB",
+   "TTS",
+   "voice cloning",
+   "AI voice",
+   "open source AI",
+   "speech synthesis",
+   "text to speech"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#VoiceAI",
+   "#OpenSource"
+  ],
+  "chip": "NEW MODEL",
+  "source": "https://github.com/OpenBMB/VoxCPM",
+  "keys": [
+   "gh:openbmb/voxcpm"
+  ],
+  "entity": "gh:openbmb/voxcpm",
+  "duration": 24.63,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean visual design with well-aligned graphics, clear code snippets, and readable typography."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261229-1045.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261229-1045-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-29 13:00",
+  "due_at": "2026-12-29T07:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "LtLs5DPWe50",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/LtLs5DPWe50",
+    "via": "youtube"
+   }
+  }
  }
 ]
