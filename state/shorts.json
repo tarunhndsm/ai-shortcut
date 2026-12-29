@@ -6600,7 +6600,7 @@
  {
   "id": "as-20261229-1045",
   "made_at": "2026-12-29T05:19:51Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "OpenBMB releases VoxCPM2, an open-source voice AI model for multilingual speech, custom voice design, and zero-shot voice cloning",
   "title": "VoxCPM2 Clones and Designs Voices Locally",
   "description": "OpenBMB released VoxCPM2, an open-source speech model with voice design and controllable cloning. It supports 30 languages and runs locally on consumer GPUs.",
@@ -6644,10 +6644,11 @@
   "posted": {
    "youtube": {
     "id": "LtLs5DPWe50",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/LtLs5DPWe50",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-29T07:30:17Z"
  }
 ]
