@@ -6705,5 +6705,58 @@
    }
   },
   "posted_at": "2026-12-29T14:30:11Z"
+ },
+ {
+  "id": "as-20261230-0326",
+  "made_at": "2026-12-29T22:04:12Z",
+  "status": "scheduled",
+  "story": "Marlin-4B is a 2.6 GB model that runs at 115 tokens per second while beating Mistral 24B",
+  "title": "Marlin 4B: Tiny 2.6 GB Model Outscoring 24B LLMs",
+  "description": "Marlin 4B brings high-speed local AI reasoning to standard laptops with just a 2.6 GB download. Running at 114.9 tokens per second on Apple M4 Max, it beats larger models like Devstral Small 2 24B on standard benchmark averages.",
+  "tags": [
+   "Marlin 4B",
+   "Local AI",
+   "LLM",
+   "Open Source AI",
+   "AI Reasoning",
+   "Machine Learning",
+   "Qwen",
+   "PyTorch"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#AI",
+   "#Tech"
+  ],
+  "chip": "OPEN SOURCE",
+  "source": "https://github.com/simeronAI/marlin",
+  "keys": [
+   "https://github.com/simeronAI/marlin"
+  ],
+  "entity": "",
+  "duration": 31.22,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.6-flash",
+  "problems": [],
+  "judge": {
+   "score": 10,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean, highly professional graphics with crisp typography, smooth animated charts, and flawless alignment with the script."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261230-0326.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261230-0326-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-30 06:00",
+  "due_at": "2026-12-30T00:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "PYxplHa1Kww",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/PYxplHa1Kww",
+    "via": "youtube"
+   }
+  }
  }
 ]
