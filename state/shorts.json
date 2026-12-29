@@ -6654,7 +6654,7 @@
  {
   "id": "as-20261229-1726",
   "made_at": "2026-12-29T12:02:16Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Anthropic admits to putting a trojan check in Claude Desktop, sparking massive backlash and bans.",
   "title": "Did Claude Desktop secretly scan your PC?",
   "description": "Anthropic recently admitted that Claude Desktop included a hidden module used to scan user hardware. Here is what they collected, how to check if you were affected, and how to remove the code.",
@@ -6699,10 +6699,11 @@
   "posted": {
    "youtube": {
     "id": "ErDtSm-RSFc",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/ErDtSm-RSFc",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-29T14:30:11Z"
  }
 ]
