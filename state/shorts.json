@@ -6650,5 +6650,59 @@
    }
   },
   "posted_at": "2026-12-29T07:30:17Z"
+ },
+ {
+  "id": "as-20261229-1726",
+  "made_at": "2026-12-29T12:02:16Z",
+  "status": "scheduled",
+  "story": "Anthropic admits to putting a trojan check in Claude Desktop, sparking massive backlash and bans.",
+  "title": "Did Claude Desktop secretly scan your PC?",
+  "description": "Anthropic recently admitted that Claude Desktop included a hidden module used to scan user hardware. Here is what they collected, how to check if you were affected, and how to remove the code.",
+  "tags": [
+   "Claude Desktop",
+   "Anthropic",
+   "Umber Finch",
+   "Cybersecurity",
+   "AI News",
+   "Privacy",
+   "Tech News"
+  ],
+  "hashtags": [
+   "#Claude",
+   "#Anthropic",
+   "#Shorts"
+  ],
+  "chip": "AI NEWS",
+  "source": "https://twitter.com/addyosmani/status/2137276318526148657",
+  "keys": [
+   "https://twitter.com/addyosmani/status/2137276318526148657",
+   "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "https://github.com/LayoutXML/Umber-Finch-check"
+  ],
+  "entity": "",
+  "duration": 28.49,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3-flash-preview",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean visual design matching the script well, no major defects."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261229-1726.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261229-1726-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-29 20:00",
+  "due_at": "2026-12-29T14:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "ErDtSm-RSFc",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/ErDtSm-RSFc",
+    "via": "youtube"
+   }
+  }
  }
 ]
