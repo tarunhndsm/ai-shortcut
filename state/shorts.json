@@ -6503,7 +6503,7 @@
  {
   "id": "as-20261229-0326",
   "made_at": "2026-12-28T22:02:09Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "MinerU converts complex PDFs and scanned documents into LLM-ready Markdown",
   "title": "Turn Messy PDFs into Clean Markdown with MinerU",
   "description": "MinerU converts scanned documents, formulas, and complex tables into structured Markdown and JSON for AI agents. It scores 95.07 on the Real5 OmniDocBench benchmark.",
@@ -6546,10 +6546,11 @@
   "posted": {
    "youtube": {
     "id": "SJBtZo83U_0",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/SJBtZo83U_0",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-29T00:30:28Z"
  }
 ]
