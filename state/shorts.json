@@ -6552,5 +6552,49 @@
    }
   },
   "posted_at": "2026-12-29T00:30:28Z"
+ },
+ {
+  "id": "as-20261229-1015",
+  "made_at": "2026-12-29T04:49:35Z",
+  "status": "rejected",
+  "story": "Telegram open-sources TinyASR, an ultra-lightweight speech recognition model",
+  "title": "Telegram TinyASR: Fast On-Device Speech AI",
+  "description": "Telegram open-sourced TinyASR, an ultra-lightweight speech recognition model supporting 75 languages. It runs quantized INT4 models under 40 megabytes locally on mobile, desktop, and web browsers.",
+  "tags": [
+   "TinyASR",
+   "Telegram",
+   "speech recognition",
+   "on-device AI",
+   "open source AI",
+   "ASR",
+   "WebAssembly",
+   "quantization"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#TinyASR",
+   "#AI"
+  ],
+  "chip": "OPEN SOURCE",
+  "source": "https://huggingface.co/TelegramMessenger/TinyASR",
+  "keys": [
+   "hf:telegrammessenger/tinyasr"
+  ],
+  "entity": "hf:telegrammessenger/tinyasr",
+  "duration": 28.635,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.6-flash",
+  "problems": [],
+  "judge": {
+   "score": 6,
+   "publish": false,
+   "defects": [
+    "Subtitle truncation in frame 7: caption displays 'five languages with' missing 'seventy' from 'seventy five languages with'"
+   ],
+   "notes": "The video design is sleek and professional, but frame 7 has a subtitle error omitting 'seventy'."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261229-1015.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261229-1015-sheet.jpg"
  }
 ]
