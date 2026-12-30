@@ -6759,5 +6759,58 @@
    }
   },
   "posted_at": "2026-12-30T00:30:32Z"
+ },
+ {
+  "id": "as-20261230-1019",
+  "made_at": "2026-12-30T04:56:51Z",
+  "status": "scheduled",
+  "story": "gflow4ai turns AI agents into a free Windows video and image generation studio",
+  "title": "GFlow4AI: Turn AI Agents into a Free Windows Video Studio",
+  "description": "GFlow4AI is a free open-source Windows app that lets Claude, ChatGPT, or Cursor generate images and videos via your Google Flow accounts. Automate rendering locally with zero middleman servers.",
+  "tags": [
+   "gflow4ai",
+   "ai video generator",
+   "mcp server",
+   "claude",
+   "cursor ai",
+   "google flow",
+   "open source ai",
+   "windows app"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#AIVideo",
+   "#OpenSource"
+  ],
+  "chip": "FREE TOOL",
+  "source": "https://github.com/andrew-babo/gflow4ai",
+  "keys": [
+   "gh:andrew-babo/gflow4ai"
+  ],
+  "entity": "gh:andrew-babo/gflow4ai",
+  "duration": 29.19,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.6-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean graphics, strong layout consistency, and accurate visuals matching the script."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261230-1019.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261230-1019-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-30 13:00",
+  "due_at": "2026-12-30T07:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "1wprJmlUJRU",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/1wprJmlUJRU",
+    "via": "youtube"
+   }
+  }
  }
 ]
