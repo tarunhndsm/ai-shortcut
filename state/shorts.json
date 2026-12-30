@@ -6709,7 +6709,7 @@
  {
   "id": "as-20261230-0326",
   "made_at": "2026-12-29T22:04:12Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Marlin-4B is a 2.6 GB model that runs at 115 tokens per second while beating Mistral 24B",
   "title": "Marlin 4B: Tiny 2.6 GB Model Outscoring 24B LLMs",
   "description": "Marlin 4B brings high-speed local AI reasoning to standard laptops with just a 2.6 GB download. Running at 114.9 tokens per second on Apple M4 Max, it beats larger models like Devstral Small 2 24B on standard benchmark averages.",
@@ -6753,10 +6753,11 @@
   "posted": {
    "youtube": {
     "id": "PYxplHa1Kww",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/PYxplHa1Kww",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-30T00:30:32Z"
  }
 ]
