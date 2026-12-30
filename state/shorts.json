@@ -6763,7 +6763,7 @@
  {
   "id": "as-20261230-1019",
   "made_at": "2026-12-30T04:56:51Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "gflow4ai turns AI agents into a free Windows video and image generation studio",
   "title": "GFlow4AI: Turn AI Agents into a Free Windows Video Studio",
   "description": "GFlow4AI is a free open-source Windows app that lets Claude, ChatGPT, or Cursor generate images and videos via your Google Flow accounts. Automate rendering locally with zero middleman servers.",
@@ -6807,10 +6807,11 @@
   "posted": {
    "youtube": {
     "id": "1wprJmlUJRU",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/1wprJmlUJRU",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-30T07:30:03Z"
  }
 ]
