@@ -6817,7 +6817,7 @@
  {
   "id": "as-20261230-1722",
   "made_at": "2026-12-30T12:09:51Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Sand AI releases MAGI-2, an open-weight model for integrated audio-video generation",
   "title": "MAGI-2: Integrated Audio and Video Generation",
   "description": "MAGI-2 is a massive 482B parameter open-weight model that generates synchronized video and audio in a single pass. It provides a foundation for high-fidelity media creation for developers with high-end hardware.",
@@ -6862,10 +6862,11 @@
   "posted": {
    "youtube": {
     "id": "o-TC-i9PxyI",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/o-TC-i9PxyI",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-30T14:30:30Z"
  }
 ]
