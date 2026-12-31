@@ -6990,5 +6990,59 @@
   "breaking": true,
   "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261231-0717.mp4",
   "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261231-0717-sheet.jpg"
+ },
+ {
+  "id": "as-20261231-1018",
+  "made_at": "2026-12-31T04:52:22Z",
+  "status": "scheduled",
+  "story": "RAEA renders 3D scenes, motion graphics, and games directly from plain text prompts on your GPU.",
+  "title": "Render 3D and Games from Text with RAEA",
+  "description": "Build videos, 3D scenes, and games locally using RAEA. It’s an open-source engine that works with AI agents to turn prompts into high-speed graphics on your own GPU.",
+  "tags": [
+   "RAEA",
+   "AI graphics",
+   "3D rendering",
+   "game engine",
+   "open source",
+   "GPU rendering",
+   "motion graphics",
+   "TypeScript",
+   "AI agents"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#AI",
+   "#GameDev"
+  ],
+  "chip": "OPEN SOURCE",
+  "source": "https://github.com/shinyobjectz/raea",
+  "keys": [
+   "gh:shinyobjectz/raea"
+  ],
+  "entity": "gh:shinyobjectz/raea",
+  "duration": 28.17,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3-flash-preview",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean visual presentation matching the script with good UI overlays and high production quality."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261231-1018.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261231-1018-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2026-12-31 13:00",
+  "due_at": "2026-12-31T07:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "tKJzpRgwGPE",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/tKJzpRgwGPE",
+    "via": "youtube"
+   }
+  }
  }
 ]
