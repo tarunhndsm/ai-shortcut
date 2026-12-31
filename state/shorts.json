@@ -6943,5 +6943,52 @@
   "status": "failed",
   "title": "",
   "keys": []
+ },
+ {
+  "id": "as-20261231-0717",
+  "made_at": "2026-12-31T01:58:37Z",
+  "status": "rejected",
+  "story": "SpaceX used Anthropic AI to train Grok",
+  "title": "SpaceX Secretly Trained Grok on Claude's Answers",
+  "description": "SpaceX reportedly spent over a year using Anthropic's Claude models to train its Grok chatbot. Anthropic eventually blocked access and implemented strict safeguards against reasoning extraction.",
+  "tags": [
+   "SpaceX",
+   "Grok",
+   "Claude",
+   "Anthropic",
+   "Elon Musk",
+   "AI news",
+   "LLM training",
+   "distillation"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#AI",
+   "#TechNews"
+  ],
+  "chip": "AI NEWS",
+  "source": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+  "keys": [
+   "https://nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR2w2bWdiZnQzdmtnNUFCUXBhUVRHSjJNcFdmSVFBdlo4OXJOZ1JXWm9FbjlZczZqX0N5NjEwcm93amx3Z1lHR1FGZ2lHSDBWZ0NPOXNWalk5WExRRmNjcUEzQTJnVW8yTTlkNi1YZ3dUaGV5RjltSjFYZk52dEZGbmZGdl94Qzk3WUFtSkFIWS1oemFYS3MyX3RFSGM2eWxfWTAyeG5NZnBfTkowMER4SGJpOA",
+   "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers",
+   "https://techmeme.com/261230/p26"
+  ],
+  "entity": "",
+  "duration": 28.55,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.5-flash",
+  "problems": [],
+  "judge": {
+   "score": 5,
+   "publish": false,
+   "defects": [
+    "Frames 3 and 4 display an unaccepted web cookie consent overlay instead of relevant content"
+   ],
+   "notes": "Showing a website cookie consent banner during the video looks unedited and unprofessional."
+  },
+  "breaking": true,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261231-0717.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20261231-0717-sheet.jpg"
  }
 ]
