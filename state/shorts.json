@@ -7049,7 +7049,7 @@
  {
   "id": "as-20261231-1722",
   "made_at": "2026-12-31T12:01:29Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "physicsdolphin/nv-uefi-unlocker: Open-source UEFI driver that unlocks hidden Nvidia GPU features and performance",
   "title": "Unlock Hidden Nvidia GPU Power with nv-uefi-unlocker",
   "description": "nv-uefi-unlocker is an open-source UEFI driver that removes factory compute limits on Nvidia graphics cards before your OS boots. It boosts tensor performance without touching your VBIOS firmware. Everything runs in memory and reverts safely when you power down.",
@@ -7093,10 +7093,11 @@
   "posted": {
    "youtube": {
     "id": "98jsdD9fpJ8",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/98jsdD9fpJ8",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-31T14:30:34Z"
  }
 ]
