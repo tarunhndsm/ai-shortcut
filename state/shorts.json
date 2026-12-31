@@ -6872,7 +6872,7 @@
  {
   "id": "as-20261231-0309",
   "made_at": "2026-12-30T21:54:29Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Wet Pixels adds real-time 3D lighting and weather to 2D pixel art",
   "title": "Wet Pixels Adds Real-Time 3D Lighting to 2D Pixel Art",
   "description": "Wet Pixels is an open source Python toolkit and AI skill that brings real-time 3D lighting and weather to 2D pixel art scenes in game engines like Godot.",
@@ -6916,11 +6916,12 @@
   "posted": {
    "youtube": {
     "id": "X73aGnqt-Js",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/X73aGnqt-Js",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-31T00:30:31Z"
  },
  {
   "id": "as-20261231-0411",
@@ -6932,6 +6933,13 @@
  {
   "id": "as-20261231-0511",
   "made_at": "2026-12-30T23:43:19Z",
+  "status": "failed",
+  "title": "",
+  "keys": []
+ },
+ {
+  "id": "as-20261231-0617",
+  "made_at": "2026-12-31T00:55:47Z",
   "status": "failed",
   "title": "",
   "keys": []
