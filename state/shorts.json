@@ -7099,5 +7099,59 @@
    }
   },
   "posted_at": "2026-12-31T14:30:34Z"
+ },
+ {
+  "id": "as-20270101-0323",
+  "made_at": "2026-12-31T22:06:33Z",
+  "status": "scheduled",
+  "story": "SpaceXSI launches Grok 5 beta for engineering and coding, claiming top benchmark performance",
+  "title": "Grok 5 beats GPT 6.3 in engineering?",
+  "description": "SpaceXSI has launched Grok 5 in beta, a new frontier model specifically optimized for coding, aerospace engineering, and complex physics. It claims to lead GPT-6.3 Astra on professional knowledge benchmarks and is now available at half price for beta users.",
+  "tags": [
+   "Grok 5",
+   "SpaceX AI",
+   "AI coding",
+   "Tesla AI",
+   "GPT-6.3 Astra",
+   "Engineering AI",
+   "Beta Launch",
+   "AI Benchmarks"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#AI",
+   "#Engineering"
+  ],
+  "chip": "LAUNCH",
+  "source": "https://spacexsi.com/news/grok-5",
+  "keys": [
+   "https://techmeme.com/261231/p20",
+   "https://spacexsi.com/news/grok-5"
+  ],
+  "entity": "",
+  "duration": 31.47,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3-flash-preview",
+  "problems": [],
+  "judge": {
+   "score": 10,
+   "publish": true,
+   "defects": [],
+   "notes": "Visually clean, perfectly synchronized with script, professional design."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20270101-0323.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20270101-0323-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2027-01-01 06:00",
+  "due_at": "2027-01-01T00:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "KezC3BDBgBg",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/KezC3BDBgBg",
+    "via": "youtube"
+   }
+  }
  }
 ]
