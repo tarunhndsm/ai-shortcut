@@ -6994,7 +6994,7 @@
  {
   "id": "as-20261231-1018",
   "made_at": "2026-12-31T04:52:22Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "RAEA renders 3D scenes, motion graphics, and games directly from plain text prompts on your GPU.",
   "title": "Render 3D and Games from Text with RAEA",
   "description": "Build videos, 3D scenes, and games locally using RAEA. It’s an open-source engine that works with AI agents to turn prompts into high-speed graphics on your own GPU.",
@@ -7039,10 +7039,11 @@
   "posted": {
    "youtube": {
     "id": "tKJzpRgwGPE",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/tKJzpRgwGPE",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2026-12-31T07:30:09Z"
  }
 ]
