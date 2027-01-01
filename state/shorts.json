@@ -7210,5 +7210,59 @@
   "slot": "breaking 2027-01-01 07:44",
   "due_at": "2027-01-01T02:14:26Z",
   "posted_at": "2027-01-01T02:14:48Z"
+ },
+ {
+  "id": "as-20270101-1015",
+  "made_at": "2027-01-01T04:52:31Z",
+  "status": "scheduled",
+  "story": "Meta open-sources Stem Fission for SOTA AI audio source separation",
+  "title": "Stem Fission: Meta's Open Source Audio Separator",
+  "description": "Meta open-sourced Stem Fission, a state-of-the-art model that separates songs into vocals, bass, drums, and other stems. It includes a lightweight version running forty times faster on consumer hardware. Here is what you need to know to run it locally.",
+  "tags": [
+   "Stem Fission",
+   "Meta AI",
+   "audio separation",
+   "vocal remover",
+   "stem separation",
+   "open source AI",
+   "music production",
+   "Hugging Face"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#StemFission",
+   "#OpenSourceAI"
+  ],
+  "chip": "OPEN SOURCE",
+  "source": "https://github.com/facebookresearch/stem-fission",
+  "keys": [
+   "gh:facebookresearch/stem-fission",
+   "hf:facebook/stem-fission"
+  ],
+  "entity": "gh:facebookresearch/stem-fission",
+  "duration": 26.215,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean presentation, good alignment, and accurate visuals matching the script."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20270101-1015.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20270101-1015-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2027-01-01 13:00",
+  "due_at": "2027-01-01T07:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "d6cxTchQj68",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/d6cxTchQj68",
+    "via": "youtube"
+   }
+  }
  }
 ]
