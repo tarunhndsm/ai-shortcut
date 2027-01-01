@@ -7158,7 +7158,7 @@
  {
   "id": "as-20270101-0524",
   "made_at": "2027-01-01T00:07:02Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "River-1-Base: 2.66T-parameter open-weight model",
   "title": "River-1-Base: The 2.66T Model Built by 4 People",
   "description": "River AI released River-1-Base, a 2.66-trillion-parameter open-weight Mixture of Experts model. Trained on 2,304 GB300 GPUs by a four-person team, it pushes MoE sparsity to 50x.",
@@ -7208,6 +7208,7 @@
    }
   },
   "slot": "breaking 2027-01-01 07:44",
-  "due_at": "2027-01-01T02:14:26Z"
+  "due_at": "2027-01-01T02:14:26Z",
+  "posted_at": "2027-01-01T02:14:48Z"
  }
 ]
