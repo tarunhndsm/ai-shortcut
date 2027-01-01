@@ -7265,5 +7265,58 @@
    }
   },
   "posted_at": "2027-01-01T07:30:38Z"
+ },
+ {
+  "id": "as-20270101-1717",
+  "made_at": "2027-01-01T12:02:38Z",
+  "status": "scheduled",
+  "story": "OpenBMB releases MiniCPM-o 5.5, a real-time open-source any-to-any multimodal AI model",
+  "title": "MiniCPM-o 5.5: Real-time voice and vision on your hardware",
+  "description": "OpenBMB released MiniCPM-o 5.5, an open-source multimodal model running real-time speech and vision. It fits under eight gigabytes of memory for local deployment.",
+  "tags": [
+   "MiniCPM-o 5.5",
+   "OpenBMB",
+   "multimodal AI",
+   "open source AI",
+   "local LLM",
+   "real time voice",
+   "computer vision",
+   "on device AI"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#MiniCPMo",
+   "#OpenSourceAI"
+  ],
+  "chip": "NEW MODEL",
+  "source": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+  "keys": [
+   "hf:openbmb/minicpm-o-5_5"
+  ],
+  "entity": "hf:openbmb/minicpm-o-5_5",
+  "duration": 30.22,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Visually clean and professional, matching the script well."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20270101-1717.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20270101-1717-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2027-01-01 20:00",
+  "due_at": "2027-01-01T14:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "PxCGtf_IEBs",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/PxCGtf_IEBs",
+    "via": "youtube"
+   }
+  }
  }
 ]
