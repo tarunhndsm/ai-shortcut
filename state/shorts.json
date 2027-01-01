@@ -7319,5 +7319,58 @@
    }
   },
   "posted_at": "2027-01-01T14:30:16Z"
+ },
+ {
+  "id": "as-20270102-0308",
+  "made_at": "2027-01-01T21:44:23Z",
+  "status": "scheduled",
+  "story": "Bleed launches an open browser design canvas combining layout, photo editing, and live shaders for humans and AI agents",
+  "title": "Bleed: The Free Browser Design Tool Built for AI Agents",
+  "description": "Bleed puts vector design, photo editing, and live shaders into an open browser canvas. It requires no login, opens Figma and Photoshop files, and connects directly to AI agents via MCP.",
+  "tags": [
+   "Bleed",
+   "Figma alternative",
+   "open source design",
+   "browser design tool",
+   "WebGPU",
+   "AI agents",
+   "MCP design tool",
+   "photo editor"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#DesignTools",
+   "#OpenSource"
+  ],
+  "chip": "FREE TOOL",
+  "source": "https://github.com/anomalyco/bleed",
+  "keys": [
+   "gh:anomalyco/bleed"
+  ],
+  "entity": "gh:anomalyco/bleed",
+  "duration": 20.905,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean, highly professional tech visual design with clear typography and strong visual presentation."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20270102-0308.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20270102-0308-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2027-01-02 06:00",
+  "due_at": "2027-01-02T00:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "7hmRgzoCHFc",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/7hmRgzoCHFc",
+    "via": "youtube"
+   }
+  }
  }
 ]
