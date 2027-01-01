@@ -7103,7 +7103,7 @@
  {
   "id": "as-20270101-0323",
   "made_at": "2026-12-31T22:06:33Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "SpaceXSI launches Grok 5 beta for engineering and coding, claiming top benchmark performance",
   "title": "Grok 5 beats GPT 6.3 in engineering?",
   "description": "SpaceXSI has launched Grok 5 in beta, a new frontier model specifically optimized for coding, aerospace engineering, and complex physics. It claims to lead GPT-6.3 Astra on professional knowledge benchmarks and is now available at half price for beta users.",
@@ -7148,11 +7148,12 @@
   "posted": {
    "youtube": {
     "id": "KezC3BDBgBg",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/KezC3BDBgBg",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2027-01-01T00:30:06Z"
  },
  {
   "id": "as-20270101-0524",
