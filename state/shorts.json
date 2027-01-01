@@ -7269,7 +7269,7 @@
  {
   "id": "as-20270101-1717",
   "made_at": "2027-01-01T12:02:38Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "OpenBMB releases MiniCPM-o 5.5, a real-time open-source any-to-any multimodal AI model",
   "title": "MiniCPM-o 5.5: Real-time voice and vision on your hardware",
   "description": "OpenBMB released MiniCPM-o 5.5, an open-source multimodal model running real-time speech and vision. It fits under eight gigabytes of memory for local deployment.",
@@ -7313,10 +7313,11 @@
   "posted": {
    "youtube": {
     "id": "PxCGtf_IEBs",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/PxCGtf_IEBs",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2027-01-01T14:30:16Z"
  }
 ]
