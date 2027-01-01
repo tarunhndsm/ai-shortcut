@@ -7153,5 +7153,50 @@
     "via": "youtube"
    }
   }
+ },
+ {
+  "id": "as-20270101-0524",
+  "made_at": "2027-01-01T00:07:02Z",
+  "status": "ready",
+  "story": "River-1-Base: 2.66T-parameter open-weight model",
+  "title": "River-1-Base: The 2.66T Model Built by 4 People",
+  "description": "River AI released River-1-Base, a 2.66-trillion-parameter open-weight Mixture of Experts model. Trained on 2,304 GB300 GPUs by a four-person team, it pushes MoE sparsity to 50x.",
+  "tags": [
+   "River-1-Base",
+   "River AI",
+   "open weight",
+   "LLM",
+   "machine learning",
+   "deep learning",
+   "AI news",
+   "Mixture of Experts"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#OpenSourceAI",
+   "#MachineLearning"
+  ],
+  "chip": "NEW MODEL",
+  "source": "https://huggingface.co/riverai-org/River-1-Base",
+  "keys": [
+   "https://river.ai/river-1-base",
+   "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+   "hf:riverai-org/river-1-base",
+   "https://techmeme.com/261231/p14"
+  ],
+  "entity": "",
+  "duration": 28.56,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 9,
+   "publish": true,
+   "defects": [],
+   "notes": "Professional layout, clean typography, perfectly matches script content."
+  },
+  "breaking": true,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20270101-0524.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20270101-0524-sheet.jpg"
  }
 ]
