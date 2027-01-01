@@ -7214,7 +7214,7 @@
  {
   "id": "as-20270101-1015",
   "made_at": "2027-01-01T04:52:31Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Meta open-sources Stem Fission for SOTA AI audio source separation",
   "title": "Stem Fission: Meta's Open Source Audio Separator",
   "description": "Meta open-sourced Stem Fission, a state-of-the-art model that separates songs into vocals, bass, drums, and other stems. It includes a lightweight version running forty times faster on consumer hardware. Here is what you need to know to run it locally.",
@@ -7259,10 +7259,11 @@
   "posted": {
    "youtube": {
     "id": "d6cxTchQj68",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/d6cxTchQj68",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2027-01-01T07:30:38Z"
  }
 ]
