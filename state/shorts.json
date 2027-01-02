@@ -7377,7 +7377,7 @@
  {
   "id": "as-20270102-1023",
   "made_at": "2027-01-02T04:57:51Z",
-  "status": "scheduled",
+  "status": "posted",
   "story": "Procedural interactive human rendered live in browser via WebGPU with no images or 3D scans",
   "title": "Nobody: A Realistic Human in Pure WebGPU Code",
   "description": "Nobody renders an interactive, photorealistic human face entirely in your browser without any images or 3D scans. Powered by WebGPU and TypeScript, the entire simulation bundles into a single lightweight HTML file.",
@@ -7421,10 +7421,11 @@
   "posted": {
    "youtube": {
     "id": "2viv7MrcImo",
-    "status": "scheduled",
+    "status": "sent",
     "link": "https://www.youtube.com/shorts/2viv7MrcImo",
     "via": "youtube"
    }
-  }
+  },
+  "posted_at": "2027-01-02T07:30:14Z"
  }
 ]
