@@ -7373,5 +7373,58 @@
    }
   },
   "posted_at": "2027-01-02T00:30:04Z"
+ },
+ {
+  "id": "as-20270102-1023",
+  "made_at": "2027-01-02T04:57:51Z",
+  "status": "scheduled",
+  "story": "Procedural interactive human rendered live in browser via WebGPU with no images or 3D scans",
+  "title": "Nobody: A Realistic Human in Pure WebGPU Code",
+  "description": "Nobody renders an interactive, photorealistic human face entirely in your browser without any images or 3D scans. Powered by WebGPU and TypeScript, the entire simulation bundles into a single lightweight HTML file.",
+  "tags": [
+   "WebGPU",
+   "Nobody",
+   "TypeScript",
+   "creative coding",
+   "procedural generation",
+   "web development",
+   "graphics programming",
+   "open source"
+  ],
+  "hashtags": [
+   "#Shorts",
+   "#WebGPU",
+   "#CreativeCoding"
+  ],
+  "chip": "OPEN SOURCE",
+  "source": "https://github.com/EddizEge/nobody",
+  "keys": [
+   "gh:eddizege/nobody"
+  ],
+  "entity": "gh:eddizege/nobody",
+  "duration": 31.31,
+  "voice": "gemini-3.8-flash-tts",
+  "writer": "gemini-3.7-flash",
+  "problems": [],
+  "judge": {
+   "score": 7,
+   "publish": true,
+   "defects": [],
+   "notes": "Clean visual presentation, strong typography, and accurate visual synchronization."
+  },
+  "breaking": false,
+  "video": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20270102-1023.mp4",
+  "sheet": "https://github.com/tarunhndsm/ai-shortcut/releases/download/media/as-20270102-1023-sheet.jpg",
+  "book_tries": 1,
+  "slot": "2027-01-02 13:00",
+  "due_at": "2027-01-02T07:30:00Z",
+  "posted": {
+   "youtube": {
+    "id": "2viv7MrcImo",
+    "status": "scheduled",
+    "link": "https://www.youtube.com/shorts/2viv7MrcImo",
+    "via": "youtube"
+   }
+  }
  }
 ]
